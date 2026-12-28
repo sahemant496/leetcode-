@@ -4,5 +4,6 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [How Many Numbers Are Smaller Than the Current Number](./LeetCode/how-many-numbers-are-smaller-than-the-current-number) - *Easy*
 - [Count Odd Numbers in an Interval Range](./LeetCode/count-odd-numbers-in-an-interval-range) - *Easy*
 - [Fizz Buzz](./LeetCode/fizz-buzz) - *Easy*
