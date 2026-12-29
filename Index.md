@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Subtract the Product and Sum of Digits of an Integer](./LeetCode/subtract-the-product-and-sum-of-digits-of-an-integer) - *Easy*
 - [Palindrome Number](./LeetCode/palindrome-number) - *Easy*
 - [Count the Digits That Divide a Number](./LeetCode/count-the-digits-that-divide-a-number) - *Easy*
 - [How Many Numbers Are Smaller Than the Current Number](./LeetCode/how-many-numbers-are-smaller-than-the-current-number) - *Easy*
