@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Fibonacci Number](./LeetCode/fibonacci-number) - *Easy*
 - [Kids With the Greatest Number of Candies](./LeetCode/kids-with-the-greatest-number-of-candies) - *Easy*
 - [Subtract the Product and Sum of Digits of an Integer](./LeetCode/subtract-the-product-and-sum-of-digits-of-an-integer) - *Easy*
 - [Palindrome Number](./LeetCode/palindrome-number) - *Easy*
