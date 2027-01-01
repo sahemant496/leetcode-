@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Pow(x, n)](./LeetCode/pow-x-n) - *Medium*
 - [Power of Three](./LeetCode/power-of-three) - *Easy*
 - [Power of Two](./LeetCode/power-of-two) - *Easy*
 - [Fibonacci Number](./LeetCode/fibonacci-number) - *Easy*
