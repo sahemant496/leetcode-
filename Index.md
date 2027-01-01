@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Power of Three](./LeetCode/power-of-three) - *Easy*
 - [Power of Two](./LeetCode/power-of-two) - *Easy*
 - [Fibonacci Number](./LeetCode/fibonacci-number) - *Easy*
 - [Kids With the Greatest Number of Candies](./LeetCode/kids-with-the-greatest-number-of-candies) - *Easy*
